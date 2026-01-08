@@ -1,0 +1,41 @@
+const mongoose=require('mongoose')
+const jobSchema=new mongoose.Schema({
+    jobTitle:{
+        require:true,
+        type:String
+    },
+    jobLocation:{
+        require:true,
+        type:String
+    },
+    jobDescription:{
+        require:true,
+        type:String
+    },
+    salary:{
+        require:true,
+        type:String
+    },
+    experience:{
+        require:true,
+        type:String
+    },
+    qualification:{
+        require:true,
+        type:String
+    },
+    lastDate:{
+        require:true,
+        type:String
+    },
+    publishedDate:{
+        require:true,
+        type:String
+    },
+    contactMail:{
+        type:String,
+        default:'Admin@bookstore.com'
+    }
+});
+const jobModel=mongoose.model('jobs',jobSchema)
+module.exports=jobModel
